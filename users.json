@@ -1,0 +1,50 @@
+[
+  {
+    "email": "ranjitha@hr.company.com",
+    "name": "Ranjitha",
+    "role": "hr",
+    "team": "HR"
+  },
+  {
+    "email": "rachana@dev.company.com",
+    "name": "Rachana",
+    "role": "lead",
+    "team": "Development"
+  },
+  {
+    "email": "lakshmi@dev.company.com",
+    "name": "Lakshmi",
+    "role": "lead",
+    "team": "Development"
+  },
+  {
+    "email": "madhushree@dev.company.com",
+    "name": "Madhushree",
+    "role": "lead",
+    "team": "Development"
+  },
+  {
+    "email": "dhanya@marketing.company.com",
+    "name": "Dhanya",
+    "role": "lead",
+    "team": "Marketing"
+  },
+  {
+    "email": "deekshitha@dev.company.com",
+    "name": "Deekshitha",
+    "role": "member",
+    "team": "Development"
+  },
+  {
+    "email": "arti@marketing.company.com",
+    "name": "Arti",
+    "role": "member",
+    "team": "Marketing"
+  },
+  {
+    "email": "poorvika@marketing.company.com",
+    "name": "Poorvika",
+    "role": "member",
+    "team": "Marketing"
+  }
+]
